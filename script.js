@@ -655,8 +655,7 @@ document.getElementById("signupForm").addEventListener("submit", async function(
             displayName: name
         });
 
-        alert("Account created successfully!");
-
+        showMessage("Account created successfully!", "success");
         document.getElementById("signupForm").reset();
         showAuthForm("login");
 
