@@ -8,16 +8,15 @@ import {
     signInWithEmailAndPassword,
     updateProfile
 } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
-
-const firebaseConfig = {
-    apiKey: "AIzaSyAQP7HruPit-4gjcM38pJZl4XN8DKpcwI",
+ const firebaseConfig = {
+    apiKey: "AIzaSyCkzNn5XbmvqAyR5UK2t5SZGAeT8gQIVnQ",
     authDomain: "study-hub-8d209.firebaseapp.com",
     projectId: "study-hub-8d209",
     storageBucket: "study-hub-8d209.firebasestorage.app",
     messagingSenderId: "750354928892",
-    appId: "1:750354928892:web:fe74ea6b830f4e06247379"
-};
-
+    appId: "1:750354928892:web:de1974d89fb4a309247379",
+    measurementId: "G-3KNHEPMXQ9"
+  };
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
