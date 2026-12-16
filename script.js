@@ -686,6 +686,14 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
         alert("Login failed: " + error.message);
     }
 });
+function showMessage(message, type = "success") {
+    const messageBox = document.getElementById("authMessage");
+
+    if (!messageBox) return;
+
+    messageBox.textContent = message;
+    messageBox.className = `auth-message ${type}`;
+}
 /* =====================================
    13. START WEBSITE
 ===================================== */
