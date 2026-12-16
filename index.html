@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Login Page -->
+<div class="login-screen" id="loginScreen">
+
+    <!-- Login Sidebar -->
+    <aside class="login-sidebar">
+
+        <div class="login-logo">
+            <span>🎓</span>
+            <h1>Study <span>Hub</span></h1>
+        </div>
+
+        <p class="login-subtitle">Learn • Plan • Achieve</p>
+
+      <nav class="login-nav">
+
+    <a href="#" class="active">
+        🏠 Login
+    </a>
+
+    <a href="#" onclick="showAuthForm('signup'); return false;">
+        👤 Create Account
+    </a>
+
+</nav>
+
+        <div class="login-motivation">
+            <h3>🚀 Dream Big...</h3>
+            <p>Study Smart!</p>
+        </div>
+
+        <div class="login-creator">
+            <img src="profile.jpg.jpeg" alt="Zeyad">
+            <div>
+                <strong>🎓 Study Hub</strong>
+                <small>Created by Zeyad Elaraby © 2026</small>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Login Content -->
+    <main class="login-content">
+
+        <div class="login-card" id="loginCard">
+
+            <div class="login-icon">🎓</div>
+
+            <h1>Study <span>Hub</span></h1>
+            <p class="login-tagline">Learn • Plan • Achieve</p>
+
+            <h2>Welcome Back!</h2>
+            <p>Sign in to continue your learning journey</p>
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+<input
+    type="email"
+    id="loginEmail"
+    placeholder="Enter your email address"
+    required
+>
+
+<label>Password</label>
+<input
+    type="password"
+    id="loginPassword"
+    placeholder="Enter your password"
+    required
+>
+                
+
+                <a href="#" class="forgot-password">
+                    Forgot Password?
+                </a>
+
+                <button type="submit" class="login-button">
+                    ↪ Sign In
+                </button>
+
+            </form>
+
+            <div class="create-account-link">
+                Don't have an account?
+                <a href="#" onclick="showAuthForm('signup'); return false;">Create New Account</a>
+            </div>
+
+        </div>
+
+<!-- Create Account Card -->
+<div class="login-card signup-card" id="signupCard" style="display:none;">
+
+    <div class="login-icon">🎓</div>
+
+    <h1>Study <span>Hub</span></h1>
+    <p class="login-tagline">Learn • Plan • Achieve</p>
+
+    <h2>Create Account</h2>
+    <p>Start your learning journey with us!</p>
+
+    <form id="signupForm">
+
+    <label>Full Name</label>
+    <input type="text" id="signupName"
+           placeholder="Enter your full name" required>
+
+    <label>Email Address</label>
+    <input type="email" id="signupEmail"
+           placeholder="Enter your email address" required>
+
+    <label>Password</label>
+    <input type="password" id="signupPassword"
+           placeholder="Create a password" required>
+
+    <label>Confirm Password</label>
+    <input type="password" id="confirmPassword"
+           placeholder="Confirm your password" required>
+
+    <button type="submit" class="login-button">
+        ✨ Create Account
+    </button>
+
+</form>
+
+    <div class="create-account-link">
+        Already have an account?
+        <a href="#" onclick="showAuthForm('login'); return false;">
+            Sign In
+        </a>
+    </div>
+
+</div>
+
+        <footer class="login-footer">
+            Created by Zeyad Elaraby © 2026
+        </footer>
+
+    </main>
+
+</div>
+<div class="sidebar">
+
+<div class="sidebar-logo">
+    <span class="logo-icon">🎓</span>
+    <h1>Study <span>Hub</span></h1>
+</div>
+
+<p>Learn • Plan • Achieve</p>
+
+<nav>
+    <a href="#" class="active" onclick="showSection('dashboard'); return false;">🏠 Dashboard</a>
+    <a href="#" onclick="showSection('subjects'); return false;">📚 My Subjects</a>
+    <a href="#" onclick="showSection('tasks'); return false;">📝 My Tasks</a>
+    <a href="#" onclick="showSection('planner'); return false;">📅 Weekly Planner</a>
+    <a href="#" onclick="showSection('timer-section'); return false;">⏱️ Timer</a>
+    <a href="#" onclick="showSection('progress'); return false;">📊 Progress</a>
+</nav>
+
+
+    <div class="motivation">
+        <h3>🏆 You Can Do It!</h3>
+        <p>Keep going, you're closer to your goals!</p>
+    </div>
+
+    <div class="creator-credit">
+    <img src="profile.jpg.jpeg" alt="Zeyad">
+
+        <div class="creator-info">
+            <span>🎓 Study Hub</span>
+            <small>Created by Zeyad Elaraby © 2026</small>
+        </div>
+    </div>
+
+</div>
+
+<main class="container">
+
+
+    <!-- Dashboard -->
+    <section class="page-section active" id="dashboard">
+        
+<header class="welcome">
+
+    <div class="welcome-text">
+        <h1>
+    <span class="cap-icon">🎓</span>
+    Welcome to Study Hub! 👋
+</h1>
+        <p>Study smart, achieve more!</p>
+    </div>
+
+    <button id="themeToggle" onclick="toggleTheme()">
+        🌙 Dark Mode
+    </button>
+
+</header>
+
+<div class="card study-intro-card">
+
+    <div class="intro-icon">🎓</div>
+
+    <div class="intro-content">
+        <h2>Welcome to Your Study Space</h2>
+        <p>Organize your learning, manage your tasks and achieve your goals!</p>
+    </div>
+
+    <div class="intro-arrow">➜</div>
+
+</div>
+
+    </section>
+
+    <!-- Subjects -->
+    <section class="page-section" id="subjects">
+    <div class="card subjects-card">
+
+        <div class="subjects-header">
+            <h2>
+    <span class="subjects-icon">📚</span>
+    My Subjects
+</h2>
+            <p>Manage your study subjects</p>
+        </div>
+
+        <div class="subject-input-group">
+            <input id="subjectInput" placeholder="Enter subject name">
+            <button onclick="addSubject()">+ Add Subject</button>
+        </div>
+
+        <ul id="subjectList"></ul>
+
+    </div>
+</section>
+
+    <!-- Tasks -->
+    <section class="page-section" id="tasks">
+        <div class="card tasks-card">
+            <h2>
+    <span class="tasks-icon">📝</span>
+    My Tasks
+</h2>
+            <input id="taskInput" placeholder="Enter your task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="taskList"></ul>
+        </div>
+    </section>
+
+<!-- Weekly Planner -->
+<section class="page-section" id="planner">
+    <div class="card planner-card">
+
+        <div class="planner-header">
+           <h2>
+    <span class="planner-icon">📅</span>
+    Weekly Study Planner
+</h2>
+            <p>Plan your week, crush your goals! ✨</p>
+        </div>
+
+        <div class="days-grid" id="daysGrid"></div>
+
+        <div class="planner-input">
+            <input
+                type="text"
+                id="planInput"
+                placeholder="What will you study?"
+            >
+            <button onclick="addPlan()">+ Add Plan</button>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Timer -->
+    <section class="page-section" id="timer-section">
+        <div class="card timer-card">
+            <h2>⏱️ Focus Timer</h2>
+            <div id="timer">25:00</div>
+
+            <button onclick="startTimer()">Start</button>
+            <button onclick="pauseTimer()">Pause</button>
+            <button onclick="resetTimer()">Reset</button>
+
+            
+            <div class="study-total">
+
+    <div class="study-stat">
+        <h3>⏳ Total Study Time</h3>
+        <p id="totalStudyTime">0 Minutes</p>
+    </div>
+
+    <div class="study-sessions">
+        <h3>🏆 Completed Sessions</h3>
+        <p id="completedSessions">0</p>
+    </div>
+
+</div>
+    </section>
+
+    <!-- Progress -->
+    <section class="page-section" id="progress">
+
+        <div class="card goal-card">
+            <h3>Daily Study Goal 🎯</h3>
+
+            <input type="number" id="dailyGoal"
+                placeholder="Enter minutes">
+
+            <button onclick="saveGoal()">Save Goal</button>
+
+            <p id="goalProgress">0 / 120 Minutes</p>
+
+            <div class="progress-bar">
+                <div id="goalBar"></div>
+            </div>
+        </div>
+
+        <div class="card streak-card">
+            <h3>Study Streak 🔥</h3>
+            <p id="studyStreak">0 Days</p>
+        </div>
+
+<section class="card progress-card" id="progress">
+
+    <h3>
+    <span class="progress-icon">📊</span>
+    My Progress
+</h3>
+
+    <div class="progress-layout">
+
+        <div class="progress-stats">
+
+            <div class="stat-box">
+                <h2 id="subjectCount">0</h2>
+                <p>My Subjects</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="completedCount">0</h2>
+                <p>Completed Tasks</p>
+            </div>
+
+        </div>
+
+        <div class="completion-container">
+            <h3>Completion Rate</h3>
+
+            <div class="progress-circle" id="progressCircle">
+                <div class="circle-inner">
+                    <span id="progressPercentage">0%</span>
+                </div>
+            </div>
+
+            <p>Tasks Completed</p>
+        </div>
+
+    </div>
+
+</section>
+
+        </section>
+
+    </section>
+
+</main>
+
+
+</section>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
