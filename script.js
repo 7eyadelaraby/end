@@ -678,8 +678,7 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
             password
         );
 
-        alert("Welcome back, " + (userCredential.user.displayName || "Student") + "!");
-
+       showMessage("Welcome back, " + (userCredential.user.displayName || "Student") + "!", "success");
         document.getElementById("loginScreen").style.display = "none";
 
     } catch (error) {
