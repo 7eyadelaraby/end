@@ -679,7 +679,6 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
         );
 
        showMessage("Welcome back, " + (userCredential.user.displayName || "Student") + "!", "success");
-        document.getElementById("loginScreen").style.display = "none";
 
     } catch (error) {
         alert("Login failed: " + error.message);
