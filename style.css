@@ -3446,3 +3446,11 @@ button:hover {
     background: rgba(239, 68, 68, 0.15);
     border: 1px solid #ef4444;
 }
+/* Success Message - New Style */
+.auth-message.success {
+    display: block;
+    color: #ffffff;
+    background: rgba(16, 185, 129, 0.25);
+    border: 1px solid #34d399;
+    box-shadow: 0 0 12px rgba(52, 211, 153, 0.25);
+}
