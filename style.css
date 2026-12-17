@@ -3467,3 +3467,13 @@ button:hover {
     padding: 15px;
     border-radius: 14px;
 }
+.auth-message.signup-success {
+    display: block;
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    color: #ffffff;
+    border: 2px solid #7dd3fc;
+    border-radius: 14px;
+    padding: 15px;
+    font-weight: 700;
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.5);
+}
