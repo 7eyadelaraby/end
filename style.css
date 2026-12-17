@@ -3446,6 +3446,7 @@ button:hover {
     background: rgba(239, 68, 68, 0.15);
     border: 1px solid #ef4444;
 }
+
 /* Success Message - New Style */
 .auth-message.success {
     display: block;
