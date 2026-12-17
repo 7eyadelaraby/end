@@ -678,7 +678,15 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
             password
         );
 
-       showMessage("Welcome back, " + (userCredential.user.displayName || "Student") + "!", "success");
+       showMessage(
+    "Welcome back, " + (userCredential.user.displayName || "Student") + "!",
+    "success"
+);
+
+setTimeout(function() {
+    document.getElementById("loginScreen").style.display = "none";
+    showSection("dashboard");
+}, 2000);
 
     } catch (error) {
         alert("Login failed: " + error.message);
